@@ -62,6 +62,8 @@ function showSalatTimes($location, $pt, $format, $method, $ajax = true){
       if ($hour >= 12) {
          $time_of_day = 'pm';
          if ($hour > 12) $hour -= 12;
+      } else if ($hour == 0) {
+         $hour = 12;
       }
       
       if ($min < 10) $min = "0$min";
